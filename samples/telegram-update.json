@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "result": [
+    {
+      "update_id": 101,
+      "message": {
+        "message_id": 21,
+        "from": {
+          "id": 12345,
+          "first_name": "Sree",
+          "username": "sree"
+        },
+        "chat": {
+          "id": 12345,
+          "first_name": "Sree",
+          "username": "sree",
+          "type": "private"
+        },
+        "date": 1773705600,
+        "text": "Build a small AI planner that turns texted ideas into a weekly roadmap."
+      }
+    }
+  ]
+}

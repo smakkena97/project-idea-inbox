@@ -1,0 +1,4 @@
+.env
+__pycache__/
+*.pyc
+status/telegram_offset.txt

@@ -1,0 +1,14 @@
+{
+  "chat_id": "local-test",
+  "chat_type": "private",
+  "message_id": 1,
+  "received_at": 1773709318,
+  "received_at_iso": "2026-03-17T01-01-58Z",
+  "sender_id": "local-test",
+  "sender_name": "Local Test",
+  "sender_username": "local",
+  "source": "telegram",
+  "text": "Build a small app that turns saved project ideas into weekly plans\n\nIt should help me quickly sort ideas, start a first draft, and keep momentum when I come back later.",
+  "title": "Build a small app that turns saved project ideas into weekly plans",
+  "update_id": 999999
+}
